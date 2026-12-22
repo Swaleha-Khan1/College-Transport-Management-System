@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE routes SYSTEM "routes.dtd">
+<?xml-stylesheet type="text/xsl" href="routes.xsl"?>
+<routes generated="2026-12-23 00:07">
+  <route id="3">
+    <name>Karod</name>
+    <fare>10000.00</fare>
+    <bus>
+      <number>03</number>
+      <driver>Pinku</driver>
+    </bus>
+    <stops>
+      <stop>Karod</stop>
+      <stop>Dwarka dham</stop>
+    </stops>
+  </route>
+  <route id="2">
+    <name>Koh-e-fiza</name>
+    <fare>10000.00</fare>
+    <bus>
+      <number>02</number>
+      <driver>Somu</driver>
+    </bus>
+    <stops>
+      <stop>Koh-e-fiza</stop>
+      <stop>Lal Ghati</stop>
+    </stops>
+  </route>
+  <route id="1">
+    <name>Shahjahanabaad</name>
+    <fare>12000.00</fare>
+    <bus>
+      <number>01</number>
+      <driver>Ramu</driver>
+    </bus>
+    <stops>
+      <stop>shahjahanabaad</stop>
+      <stop>idgah hills</stop>
+      <stop>adarsh hospital.</stop>
+    </stops>
+  </route>
+</routes>

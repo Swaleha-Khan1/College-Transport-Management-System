@@ -1,0 +1,16 @@
+<!-- DTD: the rules that routes.xml must follow -->
+<!ELEMENT routes (route*)>
+<!ATTLIST routes generated CDATA #REQUIRED>
+
+<!ELEMENT route (name, fare, bus?, stops)>
+<!ATTLIST route id CDATA #REQUIRED>
+
+<!ELEMENT name   (#PCDATA)>
+<!ELEMENT fare   (#PCDATA)>
+
+<!ELEMENT bus    (number, driver?)>
+<!ELEMENT number (#PCDATA)>
+<!ELEMENT driver (#PCDATA)>
+
+<!ELEMENT stops  (stop+)>
+<!ELEMENT stop   (#PCDATA)>

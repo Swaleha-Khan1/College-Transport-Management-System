@@ -1,0 +1,44 @@
+CREATE DATABASE IF NOT EXISTS transport;
+USE transport;
+
+CREATE TABLE users (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  email VARCHAR(100) NOT NULL UNIQUE,
+  password VARCHAR(255) NOT NULL,
+  role ENUM('admin','student') NOT NULL DEFAULT 'student'
+);
+
+CREATE TABLE drivers (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  phone VARCHAR(15) NOT NULL,
+  licence_no VARCHAR(30) NOT NULL UNIQUE
+);
+
+CREATE TABLE buses (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  bus_no VARCHAR(20) NOT NULL UNIQUE,
+  capacity INT NOT NULL,
+  driver_id INT NULL,
+  FOREIGN KEY (driver_id) REFERENCES drivers(id) ON DELETE SET NULL
+);
+
+CREATE TABLE routes (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  route_name VARCHAR(100) NOT NULL,
+  stops TEXT NOT NULL,
+  fare DECIMAL(8,2) NOT NULL,
+  bus_id INT NULL,
+  FOREIGN KEY (bus_id) REFERENCES buses(id) ON DELETE SET NULL
+);
+
+CREATE TABLE passes (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  user_id INT NOT NULL,
+  route_id INT NOT NULL,
+  status ENUM('pending','approved','rejected') NOT NULL DEFAULT 'pending',
+  applied_on TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
+  FOREIGN KEY (route_id) REFERENCES routes(id) ON DELETE CASCADE
+);

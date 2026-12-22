@@ -1,0 +1,173 @@
+/* College Transport Management System - shared stylesheet */
+
+:root {
+    --primary: #1f4e79;
+    --primary-dark: #163a5a;
+    --bg: #f4f6f9;
+    --card: #ffffff;
+    --border: #d9dee5;
+    --text: #222222;
+    --danger: #c0392b;
+    --success: #2e8b57;
+    --warn: #d68910;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h2 { color: var(--primary); margin-top: 0; }
+h3 { margin: 28px 0 12px; }
+a  { color: var(--primary); }
+
+/* ---------- Navigation bar ---------- */
+.topnav {
+    background: var(--primary);
+    border-radius: 8px;
+    margin-bottom: 24px;
+    padding: 0 8px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.topnav .brand {
+    color: #fff;
+    font-weight: 700;
+    padding: 14px 14px 14px 8px;
+    margin-right: 6px;
+    border-right: 1px solid rgba(255, 255, 255, 0.3);
+}
+.topnav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 14px;
+    font-size: 15px;
+}
+.topnav a:hover { background: var(--primary-dark); }
+.topnav .logout { margin-left: auto; }
+
+/* ---------- Forms ---------- */
+.container > form {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+    max-width: 520px;
+}
+form br { display: none; }
+label { display: block; font-weight: 600; margin-bottom: 4px; }
+
+input[type=text], input[type=email], input[type=password],
+input[type=number], select, textarea {
+    width: 100%;
+    padding: 9px 10px;
+    margin-bottom: 16px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font: inherit;
+    background: #fff;
+}
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid var(--primary);
+    outline-offset: 0;
+}
+#search { max-width: 420px; }
+
+/* ---------- Buttons ---------- */
+button {
+    background: var(--primary);
+    color: #fff;
+    border: 0;
+    border-radius: 6px;
+    padding: 9px 18px;
+    font: inherit;
+    cursor: pointer;
+}
+button:hover { background: var(--primary-dark); }
+.btn-danger  { background: var(--danger); }
+.btn-danger:hover  { background: #962d22; }
+.btn-success { background: var(--success); }
+.btn-success:hover { background: #226b43; }
+td button { padding: 5px 12px; font-size: 14px; }
+.container > form a { margin-left: 10px; }
+
+/* ---------- Tables ---------- */
+.table-wrap {
+    overflow-x: auto;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+table { border-collapse: collapse; width: 100%; }
+th {
+    background: var(--primary);
+    color: #fff;
+    text-align: left;
+    padding: 10px 12px;
+    white-space: nowrap;
+}
+td {
+    padding: 10px 12px;
+    border-top: 1px solid var(--border);
+    vertical-align: top;
+}
+tr:nth-child(even) td { background: #f8fafc; }
+td a { font-weight: 600; text-decoration: none; margin-right: 8px; }
+
+.status-pending, .status-approved, .status-rejected { font-weight: 700; }
+.status-pending  { color: var(--warn); }
+.status-approved { color: var(--success); }
+.status-rejected { color: var(--danger); }
+
+/* ---------- Messages ---------- */
+.alert {
+    padding: 10px 14px;
+    border-radius: 6px;
+    border: 1px solid;
+    margin: 12px 0;
+}
+.alert.error   { background: #fdecea; border-color: #f5c2bd; color: #922b21; }
+.alert.success { background: #e8f6ee; border-color: #b7e1c8; color: #1d6b41; }
+.alert.info    { background: #e8f1fb; border-color: #bcd4f0; color: #1f4e79; }
+
+/* ---------- Dashboard cards ---------- */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 16px;
+    margin: 20px 0;
+}
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px;
+    color: inherit;
+    text-decoration: none;
+    display: block;
+}
+a.card:hover { border-color: var(--primary); box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); }
+.card .num   { font-size: 32px; font-weight: 700; color: var(--primary); }
+.card .label { color: #666; }
+
+/* ---------- Login / register pages ---------- */
+body.auth .container { max-width: 440px; padding-top: 50px; }
+body.auth h2 { text-align: center; }
+body.auth p  { text-align: center; }
+
+@media (max-width: 600px) {
+    .container { padding: 12px; }
+    .topnav a { padding: 10px; }
+}
