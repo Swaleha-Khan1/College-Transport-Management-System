@@ -1,7 +1,393 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE routes SYSTEM "routes.dtd">
 <?xml-stylesheet type="text/xsl" href="routes.xsl"?>
-<routes generated="2026-12-23 00:07">
+<routes generated="2026-12-25 00:10">
+  <route id="30">
+    <name>Ashoka Garden + Dipo Chouraha Route (0182)</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 ZF 0182</number>
+    </bus>
+    <stops>
+      <stop>Bhopal Railway Station Platform 1 7:50</stop>
+      <stop>Pushpa Nagar 7:52</stop>
+      <stop>Sangam Tent House 7:53</stop>
+      <stop>80 Feet Road 7:55</stop>
+      <stop>Ashoka Garden Pani ki Tanki 8:00</stop>
+      <stop>Prabhat Square 8:02</stop>
+      <stop>Dipo Chouraha 8:25</stop>
+      <stop>Neelbad 8:40</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="28">
+    <name>Ashoka Garden + Dipo Chouraha Route (3631)</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 PA 3631</number>
+    </bus>
+    <stops>
+      <stop>Bhopal Railway Station Platform 1 7:50</stop>
+      <stop>Pushpa Nagar 7:52</stop>
+      <stop>Sangam Tent House 7:53</stop>
+      <stop>80 Feet Road 7:55</stop>
+      <stop>Ashoka Garden Pani ki Tanki 8:00</stop>
+      <stop>Prabhat Square 8:02</stop>
+      <stop>Dipo Chouraha 8:25</stop>
+      <stop>Neelbad 8:40</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="29">
+    <name>Ashoka Garden + Dipo Chouraha Route (6121)</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 ZY 6121</number>
+    </bus>
+    <stops>
+      <stop>Bhopal Railway Station Platform 1 7:50</stop>
+      <stop>Pushpa Nagar 7:52</stop>
+      <stop>Sangam Tent House 7:53</stop>
+      <stop>80 Feet Road 7:55</stop>
+      <stop>Ashoka Garden Pani ki Tanki 8:00</stop>
+      <stop>Prabhat Square 8:02</stop>
+      <stop>Dipo Chouraha 8:25</stop>
+      <stop>Neelbad 8:40</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="31">
+    <name>Ashoka Garden + Nehru Nagar Route (6769)</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 YA 6769</number>
+    </bus>
+    <stops>
+      <stop>Bhopal Railway Station Platform 1 7:50</stop>
+      <stop>Pushpa Nagar 7:52</stop>
+      <stop>Sangam Tent House 7:53</stop>
+      <stop>80 Feet Road 7:55</stop>
+      <stop>Ashoka Garden Pani ki Tanki 8:00</stop>
+      <stop>Prabhat Square 8:02</stop>
+      <stop>Panchseel Nagar 8:15</stop>
+      <stop>Manit Chouraha 8:20</stop>
+      <stop>Nehru Nagar Chouraha 8:25</stop>
+      <stop>Neelbad 8:40</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="32">
+    <name>Ashoka Garden + Nehru Nagar Route (7290)</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 YP 7290</number>
+    </bus>
+    <stops>
+      <stop>Bhopal Railway Station Platform 1 7:50</stop>
+      <stop>Pushpa Nagar 7:52</stop>
+      <stop>Sangam Tent House 7:53</stop>
+      <stop>80 Feet Road 7:55</stop>
+      <stop>Ashoka Garden Pani ki Tanki 8:00</stop>
+      <stop>Prabhat Square 8:02</stop>
+      <stop>Panchseel Nagar 8:15</stop>
+      <stop>Manit Chouraha 8:20</stop>
+      <stop>Nehru Nagar Chouraha 8:25</stop>
+      <stop>Neelbad 8:40</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="16">
+    <name>Ashta Route (1503)</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 ZN 1503</number>
+    </bus>
+    <stops>
+      <stop>Alipur 6:50</stop>
+      <stop>Old Bus Stand 6:51</stop>
+      <stop>Bhopal Naka 6:52</stop>
+      <stop>Bajaranga Colony 6:53</stop>
+      <stop>Colony Square 6:54</stop>
+      <stop>Banjari Mata 6:55</stop>
+      <stop>Kachanariya jod 7:20</stop>
+      <stop>Kotri 7:23</stop>
+      <stop>Jat khedi jod 7:25</stop>
+      <stop>Amlaha 7:35</stop>
+      <stop>Bhadakhedi jod 7:45</stop>
+      <stop>Goodwela 8:00</stop>
+      <stop>Jhagriya By-pass Sehore 8:10</stop>
+      <stop>Jhagriya 8:35</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="7">
+    <name>Ashta Route (3511)</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 PA 3511</number>
+    </bus>
+    <stops>
+      <stop>Kachnariya 7:00</stop>
+      <stop>Kotri 7:23</stop>
+      <stop>Jat khedi jod 7:25</stop>
+      <stop>Amlaha 7:35</stop>
+      <stop>Bhadakhedi jod 7:45</stop>
+      <stop>Goodwela 8:00</stop>
+      <stop>Jhagriya By-pass Sehore 8:10</stop>
+      <stop>Jhagriya 8:35</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="21">
+    <name>Ashta Route (4318)</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 YR 4318</number>
+    </bus>
+    <stops>
+      <stop>Alipur 6:50</stop>
+      <stop>Old Bus Stand 6:51</stop>
+      <stop>Bhopal Naka 6:52</stop>
+      <stop>Bajaranga Colony 6:53</stop>
+      <stop>Colony Square 6:54</stop>
+      <stop>Banjari Mata 6:55</stop>
+      <stop>Kachanariya jod 7:20</stop>
+      <stop>Kotri 7:23</stop>
+      <stop>Jat khedi jod 7:25</stop>
+      <stop>Amlaha 7:35</stop>
+      <stop>Bhadakhedi jod 7:45</stop>
+      <stop>Goodwela 8:00</stop>
+      <stop>Jhagriya By-pass Sehore 8:10</stop>
+      <stop>Jhagriya 8:35</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="14">
+    <name>Bakaniya Route</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 PA 2290</number>
+    </bus>
+    <stops>
+      <stop>Ratikheda 6:50</stop>
+      <stop>Dodi 6:55</stop>
+      <stop>Sonkach 7:25</stop>
+      <stop>Kharkheda 7:30</stop>
+      <stop>Toomda 7:45</stop>
+      <stop>Bakaniya 8:00</stop>
+      <stop>Barkheda 8:10</stop>
+      <stop>Kolukhedi 8:25</stop>
+      <stop>Khajuri 8:30</stop>
+      <stop>Lakhapur 8:40</stop>
+      <stop>Kajlash 8:45</stop>
+      <stop>Kodiya 8:50</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="23">
+    <name>Diwadiya + Icchawar Route</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 YR 4386</number>
+    </bus>
+    <stops>
+      <stop>Diwadiya 6:40</stop>
+      <stop>Jhalki 6:50</stop>
+      <stop>Kushal Pura 7:00</stop>
+      <stop>Amla 7:10</stop>
+      <stop>Nayapura 7:15</stop>
+      <stop>Siradi 7:25</stop>
+      <stop>Icchawar (Mandi) 7:28</stop>
+      <stop>Icchawar (Bus Stand) 7:30</stop>
+      <stop>Icchawar (Thana) 7:32</stop>
+      <stop>Uljhawan 8:40</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="27">
+    <name>Dwarka Dham + Ashoka Garden Route</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 PA 2127</number>
+    </bus>
+    <stops>
+      <stop>Dwarka Nagar 7:30</stop>
+      <stop>Bhopal Railway Station Platform 1 7:35</stop>
+      <stop>Pushpa Nagar 7:45</stop>
+      <stop>Sangam Tent House 7:55</stop>
+      <stop>80 Feet Road 8:10</stop>
+      <stop>Ashoka Garden Pani ki Tanki 8:30</stop>
+      <stop>Prabhat Square 8:02</stop>
+      <stop>Jinsi Square 8:10</stop>
+      <stop>Dipo 8:25</stop>
+      <stop>Neelbad 8:40</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="18">
+    <name>Fanda Route</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 PA 2515</number>
+    </bus>
+    <stops>
+      <stop>Amrod 7:10</stop>
+      <stop>Phanda 7:20</stop>
+      <stop>Padli jod 7:25</stop>
+      <stop>Kulas 7:40</stop>
+      <stop>Choti Kulas 7:45</stop>
+      <stop>Sastakhedi 7:55</stop>
+      <stop>Dubdi 8:00</stop>
+      <stop>Borkhedi 8:10</stop>
+      <stop>Khokhariya 8:15</stop>
+      <stop>Deriya 8:30</stop>
+      <stop>Mudla 8:35</stop>
+      <stop>Narela 8:40</stop>
+      <stop>Telakhedi 8:45</stop>
+      <stop>Nandni 8:50</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="4">
+    <name>Gandhinagar Route</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 PA 3496</number>
+    </bus>
+    <stops>
+      <stop>Gandhi Nagar 7:20</stop>
+      <stop>Asharam Bapu Square 7:25</stop>
+      <stop>Bhaskar Colony 7:30</stop>
+      <stop>Data Colony 7:35</stop>
+      <stop>Panchwati 7:40</stop>
+      <stop>Halalpur (Bus Stand) 7:45</stop>
+      <stop>Bairahgarh Police Station 7:50</stop>
+      <stop>Chirayu Hospital 7:55</stop>
+      <stop>Lalghati 8:05</stop>
+      <stop>Koh-E-Fiza 8:10</stop>
+      <stop>Satae Bank Square 8:12</stop>
+      <stop>Royal Market 8:14</stop>
+      <stop>Imami Gate 8:16</stop>
+      <stop>Peer Gate 8:18</stop>
+      <stop>Moti Masjid 8:20</stop>
+      <stop>Kamla Park 8:22</stop>
+      <stop>Poly Technic 8:27</stop>
+      <stop>Roshanpura 8:30</stop>
+      <stop>Jawahar Chowk 8:35</stop>
+      <stop>Bharat Mata Square 8:37</stop>
+      <stop>23 Bataliyan 8:40</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="26">
+    <name>Goutam Nagar + Panchseel Nagar Route</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 PA 1886</number>
+    </bus>
+    <stops>
+      <stop>Goutam Nagar 8:00</stop>
+      <stop>Chetak Bridge 8:05</stop>
+      <stop>Panchseel Nagar 8:15</stop>
+      <stop>Nehru Nagar Chouraha 8:25</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="9">
+    <name>Hosangabad Route</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 YR 3428</number>
+    </bus>
+    <stops>
+      <stop>Mana Goan 6:00</stop>
+      <stop>Babai 6:10</stop>
+      <stop>Jaswapur 6:40</stop>
+      <stop>Gadariya Nala 7:00</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="15">
+    <name>Icchawar Route (2289)</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 PA 2289</number>
+    </bus>
+    <stops>
+      <stop>Bhavkhedi 5:45</stop>
+      <stop>Narshing Kheda 6:10</stop>
+      <stop>Pratap Pura (Nagli Jod) 6:15</stop>
+      <stop>Torniya 6:25</stop>
+      <stop>Ram Nagar 6:35</stop>
+      <stop>Satpipliya 6:40</stop>
+      <stop>Vishankhedi 6:50</stop>
+      <stop>Molakhedi 6:55</stop>
+      <stop>Amla 7:05</stop>
+      <stop>Khudi 7:25</stop>
+      <stop>Khakarkheda 7:35</stop>
+      <stop>Hasnabad 7:40</stop>
+      <stop>Dait Colony 7:45</stop>
+      <stop>Indra Nagar 7:50</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="11">
+    <name>Icchawar Route (3522)</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 PA 3522</number>
+    </bus>
+    <stops>
+      <stop>Bhavkhedi 5:45</stop>
+      <stop>Narshing Kheda 6:10</stop>
+      <stop>Pratap Pura (Nagli Jod) 6:15</stop>
+      <stop>Torniya 6:25</stop>
+      <stop>Ram Nagar 6:35</stop>
+      <stop>Satpipliya 6:40</stop>
+      <stop>Vishankhedi 6:50</stop>
+      <stop>Molakhedi 6:55</stop>
+      <stop>Amla 7:05</stop>
+      <stop>Khudi 7:25</stop>
+      <stop>Khakarkheda 7:35</stop>
+      <stop>Hasnabad 7:40</stop>
+      <stop>Dait Colony 7:45</stop>
+      <stop>Indra Nagar 7:50</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="24">
+    <name>Itarsi Route</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 PA 4443</number>
+    </bus>
+    <stops>
+      <stop>Itarsi (Bus Stop) 6:00</stop>
+      <stop>Church 6:10</stop>
+      <stop>Rasuliya 6:15</stop>
+      <stop>Biora 6:20</stop>
+      <stop>Aandhyari 6:25</stop>
+      <stop>Rohna Gaon 6:30</stop>
+      <stop>Bhopal Chouraha 6:40</stop>
+      <stop>Budhni Town 6:45</stop>
+      <stop>Gadriya Nala 7:00</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="35">
+    <name>Kalkeda + Neelbad Route</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 ZY 7230</number>
+    </bus>
+    <stops>
+      <stop>Kalkeda 8:30</stop>
+      <stop>Neelbad (Durga Mandir Chouraha) 8:40</stop>
+      <stop>Neelbad (Government School Chouraha) 8:42</stop>
+      <stop>Neelbad (Kanak Sweets Chouraha) 8:44</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
   <route id="3">
     <name>Karod</name>
     <fare>10000.00</fare>
@@ -12,6 +398,58 @@
     <stops>
       <stop>Karod</stop>
       <stop>Dwarka dham</stop>
+    </stops>
+  </route>
+  <route id="5">
+    <name>Karond Route</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 PA 3501</number>
+    </bus>
+    <stops>
+      <stop>Asharam Chouraha 7:20</stop>
+      <stop>DwarkaDham SPS Campus 7:25</stop>
+      <stop>Lambakheda 7:40</stop>
+      <stop>Karond 7:45</stop>
+      <stop>Best Prize 7:50</stop>
+      <stop>Karond (Sabzi Mandi) 7:55</stop>
+      <stop>DIG Bungla 8:00</stop>
+      <stop>Chola Mandhir 8:05</stop>
+      <stop>Dharam Kata Chouraha 8:10</stop>
+      <stop>Sahajanibad 8:20</stop>
+      <stop>Nadra Bus Stand 8:02</stop>
+      <stop>Bharat Talkies 8:07</stop>
+      <stop>Jahangirabad 8:12</stop>
+      <stop>PHQ 8:14</stop>
+      <stop>Roshanpura 8:28</stop>
+      <stop>Bharat Mata Square 8:32</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="6">
+    <name>Katara Route</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 PA 3504</number>
+    </bus>
+    <stops>
+      <stop>Katara Hospital 7:25</stop>
+      <stop>Katara Dastoor Hostel 7:32</stop>
+      <stop>Lahar Pur 7:36</stop>
+      <stop>Bagsewaniya Ojes Hospital 7:40</stop>
+      <stop>Saket Nagar 7:45</stop>
+      <stop>AIIMS 7:47</stop>
+      <stop>Alkapuri 7:50</stop>
+      <stop>Durga Mandir 7:51</stop>
+      <stop>Barkheda Pathani 7:55</stop>
+      <stop>Awadhpuri Thana 8:00</stop>
+      <stop>Aadhar Sila Chaowk 8:02</stop>
+      <stop>Durga Chowk 8:03</stop>
+      <stop>Awadhpuri Tiraha 8:05</stop>
+      <stop>Mahatma Gandhi Chauraha 8:08</stop>
+      <stop>Red Cross 8:25</stop>
+      <stop>Panchsil Nagar 8:27</stop>
+      <stop>Ratibad Campus 9:00</stop>
     </stops>
   </route>
   <route id="2">
@@ -26,6 +464,253 @@
       <stop>Lal Ghati</stop>
     </stops>
   </route>
+  <route id="20">
+    <name>Kolar Route (1133)</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 PA 1133</number>
+    </bus>
+    <stops>
+      <stop>DPS School 7:40</stop>
+      <stop>Beraghad 7:45</stop>
+      <stop>Priyanka Nagar 7:50</stop>
+      <stop>610 Colony 7:55</stop>
+      <stop>Mansarovar Dental Hospital 8:00</stop>
+      <stop>Bashkedi 8:05</stop>
+      <stop>Saliya 8:10</stop>
+      <stop>Akriti Eco City 8:12</stop>
+      <stop>Janki Hospital 8:17</stop>
+      <stop>Auro Mall 8:20</stop>
+      <stop>Shivay Complex 8:22</stop>
+      <stop>Ishwar Nagar 8:25</stop>
+      <stop>12 No. Stop (Sai Board) 8:27</stop>
+      <stop>10 No. Market 8:30</stop>
+      <stop>Bitton Market 8:32</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="8">
+    <name>Kolar Route (3512)</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 PA 3512</number>
+    </bus>
+    <stops>
+      <stop>Gehnu Kheda 7:25</stop>
+      <stop>D-Mart 7:28</stop>
+      <stop>Lalita Nagar 7:29</stop>
+      <stop>Naya Pura 7:36</stop>
+      <stop>Mandakini 7:41</stop>
+      <stop>J.K. Hospital 7:48</stop>
+      <stop>Bansal Hospital 7:57</stop>
+      <stop>10 Number 8:10</stop>
+      <stop>Arera Petrol Pump 8:12</stop>
+      <stop>Kolar Tiraha 8:15</stop>
+      <stop>Punchsil Nagar 8:18</stop>
+      <stop>Vaishali Nagar 8:21</stop>
+      <stop>Neheru Nagar Chauraha 8:25</stop>
+      <stop>Neheru Nagar Naya Basera 8:35</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="10">
+    <name>Mandideep Route</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 PA 3513</number>
+    </bus>
+    <stops>
+      <stop>Satlapur 7:00</stop>
+      <stop>Vardhman 7:10</stop>
+      <stop>Sarakiya 7:20</stop>
+      <stop>HEG/Mandideep 7:35</stop>
+      <stop>Samardha 7:40</stop>
+      <stop>Radhapuram 7:41</stop>
+      <stop>Pal Dhaba 7:43</stop>
+      <stop>Indus Town 7:45</stop>
+      <stop>11 Meal 7:47</stop>
+      <stop>Misrod 7:50</stop>
+      <stop>Ashima Mall 7:55</stop>
+      <stop>Danish Nagar 7:57</stop>
+      <stop>Bagsawaniya Thana 8:00</stop>
+      <stop>SP 8:02</stop>
+      <stop>Narayan Nagar 8:05</stop>
+      <stop>Ganesh Mandir 8:06</stop>
+      <stop>BJP 8:07</stop>
+      <stop>Nutan College 8:10</stop>
+      <stop>Durga Petrol Pump 8:12</stop>
+      <stop>Narmada Bhawan 8:15</stop>
+      <stop>Panchsil Nagar 8:17</stop>
+      <stop>Mata Mandir 8:18</stop>
+      <stop>PNT 8:20</stop>
+      <stop>Neheru Nagar New Basti 8:21</stop>
+      <stop>Neheru Nagar Square 8:25</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="34">
+    <name>Nadra Bus Stand + Dipo Route</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 YP 7287</number>
+    </bus>
+    <stops>
+      <stop>Nadra Bus Stand 8:20</stop>
+      <stop>Jahangirabad 8:30</stop>
+      <stop>Dipo 8:40</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="25">
+    <name>Narsullaganj Route</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 PA 4446</number>
+    </bus>
+    <stops>
+      <stop>Agra 5:45</stop>
+      <stop>Majarkui 6:30</stop>
+      <stop>Naya Gaon 6:35</stop>
+      <stop>Karri 6:40</stop>
+      <stop>Khakarda 6:41</stop>
+      <stop>Soyat 7:00</stop>
+      <stop>Jamuniya 7:05</stop>
+      <stop>Nadhiyakheda 7:07</stop>
+      <stop>Kotra 7:10</stop>
+      <stop>Chakaldi 7:25</stop>
+      <stop>Dhaba Gaon 7:30</stop>
+      <stop>Amdo 7:40</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="37">
+    <name>Neelbad Route (6164)</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 ZY 6164</number>
+    </bus>
+    <stops>
+      <stop>Neelbad (Durga Mandir Chouraha) 8:40</stop>
+      <stop>Neelbad (Government School Chouraha) 8:42</stop>
+      <stop>Neelbad (Kanak Sweets Chouraha) 8:44</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="36">
+    <name>Neelbad Route (6721)</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 YA 6721</number>
+    </bus>
+    <stops>
+      <stop>Neelbad (Durga Mandir Chouraha) 8:40</stop>
+      <stop>Neelbad (Government School Chouraha) 8:42</stop>
+      <stop>Neelbad (Kanak Sweets Chouraha) 8:44</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="17">
+    <name>Piplani Route</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 PA 1543</number>
+    </bus>
+    <stops>
+      <stop>Kokta Bypass 7:50</stop>
+      <stop>SOS Piplani 8:10</stop>
+      <stop>Apsara Talkies 8:15</stop>
+      <stop>Vallabh Bhavan 8:25</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="33">
+    <name>Rani Kamlapati + Naya Basera Route</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 YP 7236</number>
+    </bus>
+    <stops>
+      <stop>Ganesh Mandir 8:06</stop>
+      <stop>BJP 8:07</stop>
+      <stop>Nutan College 8:10</stop>
+      <stop>Durga Petrol Pump 8:12</stop>
+      <stop>Narmada Bhawan 8:15</stop>
+      <stop>Panchsil Nagar 8:17</stop>
+      <stop>Mata Mandir 8:18</stop>
+      <stop>PNT 8:20</stop>
+      <stop>Neheru Nagar New Basti 8:21</stop>
+      <stop>Neheru Nagar Square 8:25</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="22">
+    <name>Rehti Route (3427)</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 YR 3427</number>
+    </bus>
+    <stops>
+      <stop>Narsullaganj 6:00</stop>
+      <stop>Rala 6:05</stop>
+      <stop>Satrana 6:20</stop>
+      <stop>Nipaniya 6:30</stop>
+      <stop>Ramgada 6:35</stop>
+      <stop>Kakvana 6:40</stop>
+      <stop>Bor ghati 6:50</stop>
+      <stop>Rehti 7:00</stop>
+      <stop>Malimaya 7:10</stop>
+      <stop>Bordi 7:25</stop>
+      <stop>Amdo 7:40</stop>
+      <stop>Bilkisganj 8:55</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="12">
+    <name>Rehti Route (3521)</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 PA 3521</number>
+    </bus>
+    <stops>
+      <stop>Agra 5:45</stop>
+      <stop>Majarkui 6:30</stop>
+      <stop>Naya Gaon 6:35</stop>
+      <stop>Karri 6:40</stop>
+      <stop>Khakarda 6:41</stop>
+      <stop>Soyat 7:00</stop>
+      <stop>Jamuniya 7:05</stop>
+      <stop>Nadhiyakheda 7:07</stop>
+      <stop>Kotra 7:10</stop>
+      <stop>Chakaldi 7:25</stop>
+      <stop>Dhaba Gaon 7:30</stop>
+      <stop>Amdo 7:40</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
+  <route id="13">
+    <name>Sehore Route</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 PA 2288</number>
+    </bus>
+    <stops>
+      <stop>Kodiya 6:55</stop>
+      <stop>Ganesh Mandir 7:00</stop>
+      <stop>Moti Baba Mandir 7:03</stop>
+      <stop>Bijori Jod 7:15</stop>
+      <stop>Police Line 7:18</stop>
+      <stop>Luniya Chouraha 7:20</stop>
+      <stop>Reliance Petrol Pump 7:22</stop>
+      <stop>Indore Naka 7:25</stop>
+      <stop>Kohli Pura 7:27</stop>
+      <stop>Ganga Ashram 7:32</stop>
+      <stop>Bhopal Naka 7:40</stop>
+      <stop>Chanyak Puri 7:42</stop>
+      <stop>Chanyak Puri (Vishal Mega Mart) 7:45</stop>
+      <stop>Khurchani 8:35</stop>
+      <stop>Ratibad Campus 9:00</stop>
+    </stops>
+  </route>
   <route id="1">
     <name>Shahjahanabaad</name>
     <fare>12000.00</fare>
@@ -37,6 +722,34 @@
       <stop>shahjahanabaad</stop>
       <stop>idgah hills</stop>
       <stop>adarsh hospital.</stop>
+    </stops>
+  </route>
+  <route id="19">
+    <name>SLV Route</name>
+    <fare>0.00</fare>
+    <bus>
+      <number>MP04 ZL 9712</number>
+    </bus>
+    <stops>
+      <stop>Minal Gate No. 02 7:30</stop>
+      <stop>Ayodhya Chouraha 7:31</stop>
+      <stop>Narela Tiraha 7:32</stop>
+      <stop>Tana Tan Dhaba 7:33</stop>
+      <stop>Ayodhya Extension 7:34</stop>
+      <stop>Vrindavan Chouraha 7:35</stop>
+      <stop>Ratnagiri (Azad Nagar) 7:37</stop>
+      <stop>Anand Nagar 7:40</stop>
+      <stop>Ishan Park 7:42</stop>
+      <stop>Oriental College 7:45</stop>
+      <stop>Piplani 8:05</stop>
+      <stop>Bima Hospital 8:06</stop>
+      <stop>Indrapuri 8:07</stop>
+      <stop>J.K. Road 8:09</stop>
+      <stop>ITI Chouraha 8:10</stop>
+      <stop>Shanti Niketan 8:25</stop>
+      <stop>Bharti Niketan 8:26</stop>
+      <stop>Sangam Talkies (MP Nagar) 8:32</stop>
+      <stop>Ratibad Campus 9:00</stop>
     </stops>
   </route>
 </routes>
